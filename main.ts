@@ -1,7 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// The popup waited politely all day, purely to pick its moment.
 const line =
-  "Restart required: we waited until your unsaved deck, 40 tabs, and one fragile train of thought were perfectly balanced—then chose violence. [Restart now] [Lie to me for 10 minutes]";
+  "Restart required: we politely waited through lunch and three snoozes, then chose the exact second your unsaved deck finally made sense. [Restart now] [Ambush me mid-presentation]";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
